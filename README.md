@@ -4,9 +4,9 @@ Merhaba! Ben Kübra. Bilgisayar Programcılığı mezunuyum. Web geliştirme, ro
 
 Bu depoda, eğitimim ve kişisel gelişimim süresince geliştirdiğim web projeleri ve veritabanı çalışmaları yer almaktadır.
 
-## Öne Çıkan Projeler
-- **Kozmetik web sitesi (Güzellik Dünyası):** HTML, CSS ve Bootstrap kullanılarak geliştirilmiş responsive e-ticaret arayüzü.
-- **E-Ticaret Veri Tabanı Çalışması:** SQL tabanlı veritabanı tasarımı ve sorguları.
+## Projeler
+- **Kozmetik web sitesi:** HTML, CSS, JavaScript ve Bootstrap kullanılarak geliştirilmiş responsive e-ticaret arayüzü.
+- **Diğer Projeler:** Veritabanı çalışmaları, robotik ve Arduino projeleri.
 
 ## İletişim
 - E-posta: kubrasb9@gmail.com
